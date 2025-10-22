@@ -71,7 +71,7 @@ HTML_TEMPLATE = """
 @app.route('/')
 def index():
     url = "https://api.football-data.org/v4/competitions/PL/standings"
-    headers = {"X-Auth-Token": "demo"}  # можно позже заменить на свой токен
+    headers = {"X-Auth-Token": "e3deffed5f5840e9893c4f990711236e"}  # можно позже заменить на свой токен
 
     try:
         response = requests.get(url, headers=headers)
